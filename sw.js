@@ -1,7 +1,7 @@
 // Mundoria offline: guarda o que já foi carregado para o jogo abrir sem internet.
 // Código (assets/, com hash no nome): cache primeiro. Artes e sons: mostra o guardado
 // e atualiza por trás. Página e listas: rede primeiro, cache se estiver sem internet.
-const CACHE = "mundoria-v3";
+const CACHE = "mundoria-v4";
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(["./", "./index.html", "./manifest.webmanifest", "./sons/lista.json"]).catch(() => {})));
